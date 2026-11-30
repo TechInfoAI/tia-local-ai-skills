@@ -1,0 +1,15 @@
+{
+  "name": "tia-local-ai-skills",
+  "description": "Free local AI skills for AI agents by Tech Info AI: Ollama, Open WebUI, llama.cpp and AnythingLLM",
+  "owner": {
+    "name": "Tech Info AI",
+    "url": "https://techinfoai.net"
+  },
+  "plugins": [
+    {
+      "name": "tia-local-ai",
+      "source": "./plugins/tia-local-ai",
+      "description": "7 local AI skills: pick the right stack, choose a model that fits your RAM or GPU, set up Ollama, Open WebUI and AnythingLLM, chat with private documents, connect local models to apps through an OpenAI-compatible API, and fix slow or broken setups. No API keys."
+    }
+  ]
+}
