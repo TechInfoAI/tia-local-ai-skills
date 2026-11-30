@@ -1,0 +1,13 @@
+{
+  "name": "tia-local-ai",
+  "description": "7 local AI skills: pick the right stack, choose a model that fits your RAM or GPU, set up Ollama, Open WebUI and AnythingLLM, chat with private documents, connect local models to apps through an OpenAI-compatible API, and fix slow or broken setups. No API keys.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Tech Info AI",
+    "url": "https://techinfoai.net"
+  },
+  "homepage": "https://techinfoai.net/open-source/tia-local-ai-skills/",
+  "repository": "https://github.com/TechInfoAI/tia-local-ai-skills",
+  "license": "MIT",
+  "keywords": ["local-ai", "ollama", "open-webui", "llama-cpp", "anythingllm", "llm", "rag", "self-hosted", "private-ai"]
+}
